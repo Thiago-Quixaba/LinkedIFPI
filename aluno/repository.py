@@ -1,0 +1,1 @@
+from database.supabase import supabase
